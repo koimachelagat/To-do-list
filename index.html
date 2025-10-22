@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title> 🌸 My Productivity Hub</title>
+        <link rel="stylesheet" href="styles.css" />
+     <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <div class="header">
+      <h1>My productivity list🌸💪</h1>
+      <button id="theme-toggle">🌙</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="tasks">🗒️ Tasks</button>
+      <button class="tab" data-tab="reminders">⏰ Reminders</button>
+      <button class="tab" data-tab="checklist">✅ Checklist</button>
+    </div>
+
+    <!-- TASKS -->
+    <div class="tab-content active" id="tasks">
+      <h2>To-Do Tasks</h2>
+      <div class="input-group">
+        <input type="text" id="task-input" placeholder="Enter task..." />
+        <button id="add-task-btn">Add</button>
+      </div>
+      <ul id="task-list"></ul>
+    </div>
+
+    <!-- REMINDERS -->
+    <div class="tab-content" id="reminders">
+      <h2>Reminders</h2>
+      <div class="input-group">
+        <input type="text" id="reminder-input" placeholder="Reminder title..." />
+        <input type="datetime-local" id="reminder-time" />
+        <button id="add-reminder-btn">Set</button>
+      </div>
+      <ul id="reminder-list"></ul>
+    </div>
+
+    <!-- CHECKLIST -->
+    <div class="tab-content" id="checklist">
+      <h2>Checklist</h2>
+      <div class="input-group">
+        <input type="text" id="checklist-input" placeholder="Add checklist item..." />
+        <button id="add-checklist-btn">Add</button>
+      </div>
+      <ul id="checklist-list"></ul>
+    </div>
+  </div>
+
+  <audio id="reminder-sound" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
